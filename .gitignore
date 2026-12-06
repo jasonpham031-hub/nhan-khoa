@@ -1,0 +1,17 @@
+# Heavy raw medical source folders & binaries (never push to GitHub)
+ĐỀ/
+DE/
+SLIDE/
+BÀI SOẠN/
+SÁCH THEO BÀI/
+TRANSCRIPT THEO BÀI/
+/assets/
+*.pdf
+*.docx
+*.pptx
+*.mp4
+*.zip
+__pycache__/
+desktop.ini
+Thumbs.db
+.netlify
